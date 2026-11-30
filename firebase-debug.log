@@ -1,0 +1,20 @@
+[debug] [2026-07-13T00:17:24.002Z] ----------------------------------------------------------------------
+[debug] [2026-07-13T00:17:24.004Z] Command:       /opt/homebrew/Cellar/node/26.5.0/bin/node /opt/homebrew/bin/firebase init
+[debug] [2026-07-13T00:17:24.004Z] CLI Version:   15.23.0
+[debug] [2026-07-13T00:17:24.004Z] Platform:      darwin
+[debug] [2026-07-13T00:17:24.004Z] Node Version:  v26.5.0
+[debug] [2026-07-13T00:17:24.004Z] Detected Agent: unknown
+[debug] [2026-07-13T00:17:24.004Z] Time:          Sun Jul 12 2026 19:17:24 GMT-0500 (Central Daylight Time)
+[debug] [2026-07-13T00:17:24.004Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/jacksmiley/Documents/personal website/jack-smiley-website
+
