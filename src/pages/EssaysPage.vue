@@ -28,8 +28,8 @@
 
 <script lang="ts">
 import { defineComponent, ref, onMounted } from 'vue';
-import { getAllPosts } from '@/utils/markdownUtils';
-import type { Post } from '@/utils/markdownUtils';
+import { getAllPosts } from '@/utils/postsApi';
+import type { Post } from '@/utils/postsApi';
 
 export default defineComponent({
   name: 'EssaysPage',

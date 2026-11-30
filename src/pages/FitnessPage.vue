@@ -33,7 +33,7 @@
       <section class="section">
         <h2 class="section-title">Body Weight</h2>
         <div class="chart-wrap">
-          <Line :data="weightChartData" :options="lineChartOptions" />
+          <LineChart :data="weightChartData" :options="lineChartOptions" />
         </div>
       </section>
 
@@ -81,7 +81,7 @@
 
 <script lang="ts">
 import { defineComponent, computed } from 'vue';
-import { Line } from 'vue-chartjs';
+import { Line as LineChart } from 'vue-chartjs';
 import {
   Chart as ChartJS,
   CategoryScale,
@@ -97,7 +97,7 @@ ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, Tooltip,
 
 export default defineComponent({
   name: 'FitnessPage',
-  components: { Line },
+  components: { LineChart },
   setup() {
     function formatDate(d: string) {
       return new Date(d).toLocaleDateString('en-US', {

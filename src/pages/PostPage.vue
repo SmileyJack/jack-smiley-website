@@ -21,8 +21,8 @@
 <script lang="ts">
 import { defineComponent, ref, onMounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
-import { getPost } from '@/utils/markdownUtils';
-import type { Post } from '@/utils/markdownUtils';
+import { getPost } from '@/utils/postsApi';
+import type { Post } from '@/utils/postsApi';
 
 export default defineComponent({
   name: 'PostPage',
